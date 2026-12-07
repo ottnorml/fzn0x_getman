@@ -201,6 +201,16 @@ On macOS, install the desktop app with Homebrew:
 brew install --cask fzn0x/tap/getman-desktop
 ```
 
+This fully qualified install trusts only the named cask. If you prefer a short name:
+
+```sh
+brew tap fzn0x/tap
+brew trust --cask fzn0x/tap/getman-desktop
+brew install --cask getman-desktop
+```
+
+See [Homebrew Tap Trust](https://docs.brew.sh/Tap-Trust).
+
 The app is not notarized, so macOS blocks it the first time, as with the
 [disk image](#macos): allow it in **System Settings › Privacy & Security**
 with **Open Anyway**. The cask `getman-desktop` lives in the same tap as
@@ -391,6 +401,14 @@ On macOS and Linux:
 
 ```sh
 brew install fzn0x/tap/getman
+```
+
+This trusts only the named formula. For a short-name install:
+
+```sh
+brew tap fzn0x/tap
+brew trust --formula fzn0x/tap/getman
+brew install getman
 ```
 
 The formula `getman` lives in the tap
