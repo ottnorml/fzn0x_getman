@@ -83,6 +83,8 @@ The AUR package `getman-bin` is not published yet.
 
 - **macOS, Homebrew:** `brew install --cask fzn0x/tap/getman-desktop`
 
+Homebrew installs by fully qualified name trust only the requested cask or formula. For short-name installs, explicitly trust `fzn0x/tap/getman-desktop` with `brew trust --cask` or `fzn0x/tap/getman` with `brew trust --formula` after tapping `fzn0x/tap`. See [Homebrew Tap Trust](https://docs.brew.sh/Tap-Trust).
+
 [Installation](docs/installation.md) covers each of them, with updating
 and removing.
 
