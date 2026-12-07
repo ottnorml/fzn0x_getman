@@ -34,6 +34,8 @@ Set `GETMAN_VERSION` (such as `v0.1.0`) to install a given release, or
 brew install fzn0x/tap/getman
 ```
 
+The fully qualified name trusts only this formula. See [Homebrew Tap Trust](https://docs.brew.sh/Tap-Trust) for short-name installation.
+
 **With Scoop** (Windows):
 
 ```powershell
