@@ -27,6 +27,8 @@ Atur `GETMAN_VERSION` (misalnya `v0.1.0`) untuk meng-install rilis tertentu, ata
 brew install fzn0x/tap/getman
 ```
 
+Nama formula lengkap ini hanya memberikan kepercayaan kepada formula tersebut. Lihat [Homebrew Tap Trust](https://docs.brew.sh/Tap-Trust) untuk instalasi menggunakan nama singkat.
+
 **Dengan Scoop** (Windows):
 
 ```powershell
